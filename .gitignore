@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Secrets and environment files
+.env
+.env.*
+*.env
+polaris-runtime.env
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+
+# Node.js / Next.js
+**/node_modules/
+**/.next/
+**/out/
+**/build/
+**/coverage/
+**/.vercel/
+
+# Logs and temporary files
+*.log
+.DS_Store
